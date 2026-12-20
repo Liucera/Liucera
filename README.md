@@ -4,12 +4,14 @@ Sou estudante da Trilha de Computação em Nuvem e estou desenvolvendo meus conh
 
 ## Tecnologias que estou estudando
 
-- AWS
-- Docker e containers
-- PostgreSQL
-- Git e GitHub
-- Terraform
-- Desenvolvedor FullStack
+- Provisionamento de Serviços Computacionais(CLOUD) 480 horas pelo CAPACITA/IREDE
+- AWS - CAPACITA/IREDE
+- Docker e containers - CAPACITA/IREDE
+- PostgreSQL - CAPACITA/IREDE 
+- Git e GitHub - 30 horas pela DIO 
+- Terraform - IREDE
+- Desenvolvedor FullStack - 192 Horas pela IEL
+- Fundamentos de Rede e Cibersegurança - 140 horas pela Cisco Academy em parceria do Senac - GO
 
 ## Interesses e objetivo
 
